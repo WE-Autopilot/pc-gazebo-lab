@@ -12,6 +12,10 @@ You can then get it moving around by
 
 The bridge will then send the messages from the ros topic to the gazebo topic and badamim badaboom the car is moving around.
 
+If you'd like to launch P&C build, install, and run them.
+
+Also use `rqt_graph` to see all the nodes.
+
 ## Problems
 1. There is a weird bug where the sim will quickly pause and unpause for no reason.
 2. We need to change the way gazebo pulls in info to *not* use a twist. See Plugins header below.
