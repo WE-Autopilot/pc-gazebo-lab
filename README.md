@@ -3,7 +3,7 @@ So launching gazebo is actually a major mess and a total pain in the
 
 What's crucial is these steps:
 1. Create a .yaml document with all the mappings you care about between gazebo topics and ros topics.
-2. Launch the ros-gz bridge first using: `ros2 launch ros_gz_sim ros_gz_sim.launch.py world_sdf_file:=blue_world.sdf bridge_name:=ros_gz_bridge config_file:=gz_config.yaml use_composition:=True create_own_container:=True`
+2. Launch the ros-gz bridge first using: `ros2 launch ros_gz_sim ros_gz_sim.launch.py  bridge_name:=ros_gz_bridge config_file:=gz_config.yaml use_composition:=True create_own_container:=True`
 3. Launch Gazebo using `gz sim blue_world.sdf`
 
 You can then get it moving around by
